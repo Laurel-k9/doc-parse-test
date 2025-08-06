@@ -1,0 +1,5 @@
+openparse>=0.1.0
+pathlib
+typing-extensions
+openai>=1.0.0
+python-dotenv>=1.0.0 
